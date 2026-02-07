@@ -1,0 +1,67 @@
+.skills-section {
+  padding: 100px 50px;
+  background: #111;
+  color: #fff;
+}
+
+.skills-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.skills-container h2 {
+  font-size: 32px;
+  color: #00e5ff;
+  margin-bottom: 15px;
+}
+
+.skills-container p {
+  font-size: 16px;
+  margin-bottom: 40px;
+  color: #ccc;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #333;
+  border-radius: 5px;
+}
+
+.progress {
+  height: 100%;
+  background: #00e5ff;
+  border-radius: 5px;
+  transition: width 1.2s ease-in-out;
+}
+
+/* Animate on load */
+@keyframes fillProgress {
+  0% { width: 0; }
+  100% { width: var(--width); }
+}
+
+.progress {
+  animation: fillProgress 1.2s forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-container {
+    padding: 0 20px;
+  }
+}
